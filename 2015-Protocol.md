@@ -2,7 +2,7 @@ The new 2015 Driver Station protocol is still UDP based. However, more 2 types o
 
 ## General Client to roboRIO Packet
 Sends to port: 1110  
-Length: 12 bytes (Appears to be with Example Java Project)  
+Length: 6 bytes (Appears to be with Example Java Project)  
 Sent every: 0.02s (50 Hz)  
 Bytes:
  - 1-2: Ping
