@@ -7,7 +7,10 @@ Sent every: 0.02s (50 Hz)
 Bytes:
  - 1-2: Ping
  - 3: Unknown. Equal to `01` in tested conditions.
- - 4: Appears to be the control byte. `00` when Driver Stations starts. `04` when enabled. Becomes `00` when disabled.
+ - 4: Control byte
+    - `00` when Driver Stations starts. Probably means disabled.
+    - `04` during TeleOperated.
+    - `02` during Autonomous.
 
 ## General roboRIO Packet to Client
 Sends to port: 1150  
