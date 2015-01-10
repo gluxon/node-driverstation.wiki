@@ -16,14 +16,13 @@ Bytes:
     - `05` during Test.
 
 ### roboRIO Reboot Finished Response Packet
-
-
-## roboRIO Packet to Client
 Sent once after a roboRIO reboot finished packet. Sent twice during testing.
 Length: 27 bytes (Appears to be with Example Java Project)
 Bytes:
  - 1-2: Ping
- - 13-27: ASCII timezone (`EST5EDT` during testing)
+ - 14-27: ASCII timezone (`EST5EDT` during testing)
+
+## roboRIO Packet to Client
 
 ### General Packet
 Sends to port: 1150  
