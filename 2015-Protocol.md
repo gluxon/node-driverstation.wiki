@@ -15,8 +15,8 @@ Bytes:
     - `06` during Autonomous.
     - `05` during Test.
 
-### roboRIO Reboot Finished Response Packet
-Sent once after a roboRIO reboot finished packet. Sent twice during testing.  
+### Connected Packet
+Appears to be sent twice after the first roboRIO response and after a roboRIO reboot finished packet.
 Length: 27 bytes (Appears to be with Example Java Project)  
 Bytes:
  - 1-2: Ping
