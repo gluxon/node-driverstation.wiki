@@ -19,6 +19,10 @@ The new 2015 Driver Station protocol is still UDP based, but packets are much sm
  - `04` during TeleOperated.
  - `06` during Autonomous.
  - `05` during Test.
+- 5: Unknown
+ - `10` during normal conditions
+ - `14` during *Reboot Robot Code* and until next roboRIO response
+ - `18` during *Reboot roboRIO* and until next roboRIO response
 
 ### Connected Packet
 Appears to be sent twice after the first roboRIO response and after a roboRIO reboot finished packet.  
