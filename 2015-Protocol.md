@@ -8,10 +8,10 @@ The new 2015 Driver Station protocol is still UDP based, but packets are much sm
 ## Client to roboRIO
 
 ### General Packet
-Sends to port: 1110  
-Length: 6 bytes (Appears to be with Example Java Project)  
-Sent every: 0.02s (50 Hz)  
-Bytes:
+**Sent every**: 0.02s (50 Hz)  
+**Sends to port**: 1110  
+**Length**: 6 bytes (Appears to be with Example Java Project)  
+**Bytes**:
 - 1-2: Ping
 - 3: Unknown. `01` with tested conditions.
 - 4: Control byte
@@ -22,17 +22,17 @@ Bytes:
 
 ### Connected Packet
 Appears to be sent twice after the first roboRIO response and after a roboRIO reboot finished packet.
-Length: 27 bytes (Appears to be with Example Java Project)  
-Bytes:
+**Length**: 27 bytes (Appears to be with Example Java Project)  
+**Bytes**:
 - 1-2: Ping
 - 14-27: timezone in ASCII (`EST5EDT` during testing)
 
 ## roboRIO Packet to Client
 
 ### General Packet
-Sends to port: 1150  
-Length: 8 bytes (Appears to be with Example Java Project)  
-Bytes:
+**Sends to port**: 1150  
+**Length**: 8 bytes (Appears to be with Example Java Project)  
+**Bytes**:
 - 1-2: Pong
 - 3: Unknown. `01` with tested conditions.
 - 4: Echo/confirmation of control byte.
@@ -43,7 +43,7 @@ Bytes:
 
 ### roboRIO Reboot Finished Packet
 Sent once after a reboot  
-Length: 18 bytes (Appears to be with Example Java Project)  
-Bytes:
+**Length**: 18 bytes (Appears to be with Example Java Project)  
+**Bytes**:
 - 1-2: Pong
 - 3: Unknown. `01` with tested conditions.
