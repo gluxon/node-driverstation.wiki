@@ -29,8 +29,11 @@ Sends to port: 1150
 Length: 8 bytes (Appears to be with Example Java Project)  
 Bytes:
  - 1-2: Pong
- - 3: Unknown. Equal to `01` in tested conditions.
+ - 3: Unknown. Equal to `01` in during tested conditions.
  - 4: Echo/confirmation of control byte.
+ - 5: Unknown. Equal to `31` and occasionally `30` in during tested conditions. 
+ - 6: XX in XX.YY in hex (ex: 10 of 10.38)
+ - 7: YY in XX.YY in hex (ex: 38 of 10.38)
 
 ### roboRIO Reboot Finished Packet
 Sent once after a reboot  
