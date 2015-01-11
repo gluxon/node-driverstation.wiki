@@ -16,8 +16,8 @@ Bytes:
     - `05` during Test.
 
 ### roboRIO Reboot Finished Response Packet
-Sent once after a roboRIO reboot finished packet. Sent twice during testing.
-Length: 27 bytes (Appears to be with Example Java Project)
+Sent once after a roboRIO reboot finished packet. Sent twice during testing.  
+Length: 27 bytes (Appears to be with Example Java Project)  
 Bytes:
  - 1-2: Ping
  - 14-27: ASCII timezone (`EST5EDT` during testing)
@@ -33,7 +33,7 @@ Bytes:
  - 4: Echo/confirmation of control byte.
 
 ### roboRIO Reboot Finished Packet
-Sent once after a reboot
+Sent once after a reboot  
 Length: 18 bytes (Appears to be with Example Java Project)  
 Bytes:
  - 1-2: Pong
