@@ -3,6 +3,7 @@ The new 2015 Driver Station protocol is still UDP based, but packets are much sm
 ## Tested Conditions
 - Windows 8.1
 - Team 178
+- Timezone EST, no Daylight Savings
 
 ## Client to roboRIO
 
