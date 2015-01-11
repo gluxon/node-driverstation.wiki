@@ -47,8 +47,8 @@ Appears to be sent twice after the first roboRIO response and after a roboRIO re
 - 8: Unknown. `00` with tested conditions.
 
 ### Expanded Packet
-Every second (or every 50th packet), the roboRIO will send a larger packet with more information.
-**Sent every**: 1s (1 Hz)
+Every second (or every 50th packet), the roboRIO will send a larger packet with more information.  
+**Sent every**: 1s (1 Hz)  
 **Length**: 43 bytes (Appears to be with Example Java Project)  
 **Bytes**
 - 1-8: Information from general packet
