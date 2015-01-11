@@ -19,6 +19,7 @@ The new 2015 Driver Station protocol is still UDP based, but packets are much sm
  - `04` during TeleOperated.
  - `06` during Autonomous.
  - `05` during Test.
+ - `80` during Emergency Stop
 - 5: Unknown
  - `10` during normal conditions
  - `14` during *Reboot Robot Code* and until next roboRIO response
@@ -31,7 +32,7 @@ Appears to be sent twice after the first roboRIO response and after a roboRIO re
 - 1-2: Ping
 - 14-27: timezone in ASCII (`EST5EDT` during testing)
 
-## roboRIO Packet to Client
+## roboRIO to Client
 
 ### General Packet
 **Sends to port**: 1150  
@@ -44,6 +45,13 @@ Appears to be sent twice after the first roboRIO response and after a roboRIO re
 - 6: XX in XX.YY for battery voltage in hex (ex: 10 of 10.38)
 - 7: YY in XX.YY for battery voltage in hex (ex: 38 of 10.38)
 - 8: Unknown. `00` with tested conditions.
+
+### Expanded Packet
+Every second (or every 50th packet), the roboRIO will send a larger packet with more information.
+**Sent every**: 1s (1 Hz)
+**Length**: 43 bytes (Appears to be with Example Java Project)  
+**Bytes**
+- 1-8: Information from general packet
 
 ### roboRIO Reboot Finished Packet
 Sent once after a reboot  
