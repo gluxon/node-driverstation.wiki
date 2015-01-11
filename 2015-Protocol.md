@@ -21,7 +21,7 @@ The new 2015 Driver Station protocol is still UDP based, but packets are much sm
  - `05` during Test.
 
 ### Connected Packet
-Appears to be sent twice after the first roboRIO response and after a roboRIO reboot finished packet.
+Appears to be sent twice after the first roboRIO response and after a roboRIO reboot finished packet.  
 **Length**: 27 bytes (Appears to be with Example Java Project)  
 **Bytes**:
 - 1-2: Ping
