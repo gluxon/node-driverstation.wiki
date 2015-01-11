@@ -1,4 +1,4 @@
-The new 2015 Driver Station protocol is still UDP based. However, more 2 types of packets exist now.
+The new 2015 Driver Station protocol is still UDP based. However, more than just 2 types of packets exist now.
 
 ## Client to roboRIO
 
